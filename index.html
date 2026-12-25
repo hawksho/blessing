@@ -39,8 +39,9 @@ body{background:var(--bg);color:var(--ink);font-family:"PingFang TC","Noto Sans 
 .ghost{background:none;border:1px solid #888;color:#ddd;border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;min-width:84px}
 /* result */
 .top{position:sticky;top:0;z-index:10;background:rgba(246,244,236,.96);backdrop-filter:blur(6px);display:flex;align-items:center;gap:10px;padding:10px 18px;border-bottom:1px solid #e3e1d6}
-.top .sp{flex:1}
-.top .rescan{background:none;border:0;color:var(--g);font-size:15px;cursor:pointer;font-family:inherit;padding:6px 0}
+.top .sp{display:none}
+#fbbtn{flex:1;font-size:19px;padding:14px 20px;letter-spacing:.08em;box-shadow:0 3px 10px rgba(23,59,35,.25)}
+.top .rescan{background:none;border:0;color:var(--g);font-size:15px;white-space:nowrap;cursor:pointer;font-family:inherit;padding:6px 0}
 .ok{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:14px;padding:12px 14px;margin:14px 0;color:var(--g);font-weight:600}
 .ok i{font-style:normal;background:var(--g);color:#fff;border-radius:50%;width:28px;height:28px;display:grid;place-items:center;flex:none}
 .card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 20px #0001}
@@ -102,7 +103,7 @@ textarea{min-height:80px;resize:vertical}
 </div>
 
 <section id="result" hidden>
-  <div class="top"><button class="rescan" id="rescan">↺ 重新掃描</button><span class="sp"></span><button class="btn green small" id="fbbtn">✍️ 留下回饋</button></div>
+  <div class="top"><button class="rescan" id="rescan">↺ 重新掃描</button><span class="sp"></span><button class="btn green" id="fbbtn">✍️ 留下回饋</button></div>
   <div class="wrap">
     <div class="ok"><i>✓</i><span>找到了！這就是你手上的那張卡</span></div>
     <div class="card"><img id="dimg" alt=""><div class="body"><h3 id="dt"></h3><div id="db"></div></div></div>
