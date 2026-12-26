@@ -86,8 +86,8 @@ textarea{min-height:80px;resize:vertical}
     <p>這是一群弟兄姊妹在禱告中領受、親手畫下的祝福。<br>用手機掃描你手上的卡，看看完整的祝福。</p>
     <div class="frameicon">🖼️</div>
     <button class="btn main" id="start">📷 掃描我的卡</button><br>
-    <button class="linkbtn" id="photoBtn">或用拍照／相簿上傳</button>
-    <input type="file" id="file" accept="image/*" capture="environment" hidden>
+    <button class="linkbtn" id="photoBtn">或從相簿選一張卡片照片</button>
+    <input type="file" id="file" accept="image/*" hidden>
   </div>
   <div class="wrap">
     <div class="steps"><div><b>1</b>對準卡片的畫</div><div><b>2</b>看完整祝福</div><div><b>3</b>留下一句回饋</div></div>
@@ -98,7 +98,7 @@ textarea{min-height:80px;resize:vertical}
 <div id="scan" hidden>
   <div id="vbox"><video id="video" playsinline muted autoplay></video><div id="guide"></div>
     <div class="scantip" id="tip">把卡片「畫的那一面」放進框框裡<br><small>橫的卡片請轉直；光線亮一點更好認</small></div></div>
-  <div class="scanbar"><button class="ghost" id="cancel">取消</button><button id="shutter" aria-label="拍照辨識"></button><button class="ghost" id="usefile">上傳照片</button></div>
+  <div class="scanbar"><button class="ghost" id="cancel">取消</button><button id="shutter" aria-label="拍照辨識"></button><button class="ghost" id="usefile">從相簿選</button></div>
   <canvas id="cv" width="120" height="160" hidden></canvas>
 </div>
 
